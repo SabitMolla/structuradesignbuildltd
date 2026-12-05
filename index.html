@@ -159,6 +159,60 @@
       color: var(--muted);
     }
 
+    .leadership {
+      margin-top: 3rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .md-portrait-wrap {
+      width: 200px;
+      height: 240px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 163, 89, 0.28);
+      background:
+        radial-gradient(circle at 50% 35%, rgba(212, 163, 89, 0.16), rgba(14, 17, 22, 0.9) 75%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .md-portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .md-role {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .md-info h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+    }
+
+    .md-info p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 52ch;
+    }
+
     footer {
       width: 100%;
       max-width: 1040px;
@@ -182,6 +236,12 @@
       }
       main {
         padding: 3rem 1.5rem;
+      }
+      .leadership {
+        grid-template-columns: 1fr;
+        text-align: center;
+        justify-items: center;
+        padding: 1.5rem;
       }
     }
   </style>
@@ -223,6 +283,20 @@
         <div class="card-num">03 / BUILD</div>
         <h2>Design &amp; Build Delivery</h2>
         <p>Integrated project execution from initial concept through turnkey completion.</p>
+      </div>
+    </section>
+
+    <section class="leadership" aria-label="Leadership">
+      <div class="md-portrait-wrap">
+        <img src="assets/md-portrait.png" alt="Managing Director of Structura Design &amp; Build Ltd." />
+      </div>
+      <div class="md-info">
+        <div class="md-role">Leadership &bull; Managing Director</div>
+        <h2>Managing Director</h2>
+        <p>
+          Leading Structura Design &amp; Build Ltd. with a commitment to architectural clarity,
+          structural integrity, and dependable project delivery.
+        </p>
       </div>
     </section>
   </main>
